@@ -1,3 +1,15 @@
+# v3.87.0 (Fri Dec 11 2026)
+
+#### 🚀  Enhancement
+
+- feat: add bookmark stroke icon [#142](https://github.com/artsy/icons/pull/142) ([@xavieraujo](https://github.com/xavieraujo))
+
+#### Authors: 1
+
+- [@xavieraujo](https://github.com/xavieraujo)
+
+---
+
 # v3.86.0 (Mon Nov 23 2026)
 
 #### 🚀  Enhancement
